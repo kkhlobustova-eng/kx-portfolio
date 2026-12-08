@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "lilu",
+    "title": "Lilu",
+    "tags": [
+      "identity",
+      "sport"
+    ],
+    "categories": [
+      "identity"
+    ],
+    "cover": "assets/img/work_lilu.jpg",
+    "hero": "",
+    "about": "",
+    "constraint": "",
+    "solution": "",
+    "caseTags": [],
+    "blocks": [],
+    "next": ""
+  },
+  {
+    "slug": "la-tomatina",
+    "title": "La Tomatina",
+    "tags": [
+      "identity",
+      "cultural_event"
+    ],
+    "categories": [
+      "identity"
+    ],
+    "cover": "assets/img/work_tomatina.jpg",
+    "hero": "",
+    "about": "La Tomatina is a world-famous Spanish festival held annually in Buñol. Known for its large-scale tomato fight.",
+    "constraint": "Find a visual solution using typography.",
+    "solution": "The identity is built around the crushed tomato. A vibrant tomato red, dynamic composition inspired by flying tomatoes, varying type weights inspired by tomato splashes, and a logo inspired by the shape of a crushed tomato.",
+    "caseTags": [
+      "identity",
+      "cultural_event",
+      "study"
+    ],
+    "blocks": [
+      {
+        "type": "full",
+        "images": [
+          ""
+        ]
+      },
+      {
+        "type": "pair",
+        "images": [
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "full",
+        "images": [
+          ""
+        ]
+      }
+    ],
+    "next": "lilu"
+  },
+  {
+    "slug": "project-1",
+    "title": "Project",
+    "tags": [],
+    "categories": [
+      "poster"
+    ],
+    "cover": "",
+    "hero": "",
+    "about": "",
+    "constraint": "",
+    "solution": "",
+    "caseTags": [],
+    "blocks": [],
+    "next": ""
+  },
+  {
+    "slug": "project-2",
+    "title": "Project",
+    "tags": [],
+    "categories": [
+      "experiments"
+    ],
+    "cover": "",
+    "hero": "",
+    "about": "",
+    "constraint": "",
+    "solution": "",
+    "caseTags": [],
+    "blocks": [],
+    "next": ""
+  },
+  {
+    "slug": "project-3",
+    "title": "Project",
+    "tags": [],
+    "categories": [
+      "editorial"
+    ],
+    "cover": "",
+    "hero": "",
+    "about": "",
+    "constraint": "",
+    "solution": "",
+    "caseTags": [],
+    "blocks": [],
+    "next": ""
+  },
+  {
+    "slug": "project-4",
+    "title": "Project",
+    "tags": [],
+    "categories": [
+      "experiments"
+    ],
+    "cover": "",
+    "hero": "",
+    "about": "",
+    "constraint": "",
+    "solution": "",
+    "caseTags": [],
+    "blocks": [],
+    "next": ""
+  }
+]

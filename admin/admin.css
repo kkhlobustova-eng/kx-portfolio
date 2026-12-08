@@ -1,0 +1,223 @@
+/* Local admin UI — deliberately neutral so it never blends into the site design */
+.kx-admin,
+.kx-tools {
+  --kx-accent: #2563eb;
+  --kx-danger: #dc2626;
+  --kx-line: #d4d8dc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #1f2328;
+}
+
+/* Floating panel */
+.kx-admin {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1000;
+  width: 220px;
+  padding: 12px;
+  border: 1px solid var(--kx-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .15);
+}
+.kx-admin__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.kx-admin__collapse {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 1;
+}
+.kx-admin__collapse:hover { background: #f0f2f4; }
+.kx-admin.is-collapsed { width: auto; }
+.kx-admin.is-collapsed .kx-admin__head { margin: 0; gap: 12px; }
+.kx-admin.is-collapsed .kx-admin__body { display: none; }
+.kx-admin__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.kx-admin__switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.kx-admin__body > button {
+  padding: 8px 10px;
+  border: 1px solid var(--kx-line);
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+.kx-admin__body > button:hover:not(:disabled) { background: #f0f2f4; }
+.kx-admin__body > .kx-admin__primary {
+  border-color: var(--kx-accent);
+  background: var(--kx-accent);
+  color: #fff;
+}
+.kx-admin__body > .kx-admin__primary:hover:not(:disabled) { background: #1d4ed8; }
+.kx-admin__body > button:disabled { opacity: .45; cursor: default; }
+.kx-admin__status { margin: 0; color: #57606a; }
+.kx-admin--login { width: 280px; }
+.kx-admin__field { display: flex; flex-direction: column; gap: 6px; }
+.kx-admin__field input {
+  padding: 8px 10px;
+  border: 1px solid var(--kx-line);
+  border-radius: 8px;
+  font: inherit;
+}
+.kx-admin__body > .kx-admin__link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #57606a;
+  text-decoration: underline;
+}
+.kx-admin__body > .kx-admin__link:hover:not(:disabled) { background: none; color: #1f2328; }
+.kx-admin__status[data-kind="warn"] { color: #b45309; }
+.kx-admin__status[data-kind="ok"] { color: #15803d; }
+.kx-admin__status[data-kind="error"] { color: var(--kx-danger); }
+
+/* Buttons used on the page */
+.kx-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border: 1px solid var(--kx-line);
+  border-radius: 8px;
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #1f2328;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.kx-btn:hover { background: #f0f2f4; }
+.kx-btn--small { padding: 4px 8px; font-size: 12px; }
+.kx-btn--ghost { padding: 4px 7px; }
+.kx-btn--danger { color: var(--kx-danger); }
+.kx-btn--danger:hover { background: #fef2f2; }
+
+/* Editable text */
+.kx-editing [data-edit],
+.kx-editing [data-edit-tags] {
+  outline: 1px dashed transparent;
+  outline-offset: 4px;
+  cursor: text;
+  transition: outline-color .15s;
+}
+.kx-editing [data-edit]:hover,
+.kx-editing [data-edit-tags]:hover { outline-color: rgba(37, 99, 235, .5); }
+.kx-editing [data-edit]:focus,
+.kx-editing [data-edit-tags]:focus { outline: 2px solid #2563eb; }
+.kx-editing [data-edit]:empty::before,
+.kx-editing [data-edit-tags]:empty::before {
+  content: attr(data-placeholder);
+  color: #9aa6ad;
+}
+
+/* Media replace buttons */
+.kx-editing [data-media] { position: relative; }
+.kx-media-tools {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.kx-editing [data-media][data-empty] { outline: 2px dashed rgba(37, 99, 235, .35); outline-offset: -2px; }
+.kx-editing .kx-bar__cover .kx-media-tools,
+.kx-media-tools--inline { position: static; }
+
+/* Works page */
+.kx-editing .filters { align-items: center; }
+.kx-card-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--kx-line);
+  border-radius: 10px;
+  background: #fafbfc;
+}
+.kx-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.kx-categories label { display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; cursor: pointer; }
+.kx-create-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 365.592 / 275.355;
+  border: 2px dashed var(--kx-line);
+  border-radius: 4px;
+  background: #fafbfc;
+  font-size: 16px;
+  cursor: pointer;
+}
+.kx-create-card span { font-size: 40px; line-height: 1; color: var(--kx-accent); }
+.kx-create-card:hover { border-color: var(--kx-accent); }
+
+/* Project page */
+.kx-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 40px;
+  padding: 12px 14px;
+  border: 1px solid var(--kx-line);
+  border-radius: 10px;
+  background: #fafbfc;
+}
+.kx-bar label { display: flex; align-items: center; gap: 8px; }
+.kx-bar input,
+.kx-bar select {
+  padding: 6px 8px;
+  border: 1px solid var(--kx-line);
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+.kx-bar input { width: 200px; }
+.kx-bar__cover { display: flex; align-items: center; gap: 8px; }
+.kx-block-tools {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 6;
+  display: flex;
+  gap: 6px;
+}
+.kx-editing .block { position: relative; min-height: 48px; }
+.kx-editing .block-pair .kx-media-tools { top: 54px; }
+.kx-editing .header__logo-inner { display: block; }
+.kx-editing .header__logo-inner .kx-media-tools { top: 100%; left: 0; margin-top: 6px; }
+.kx-add-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px;
+  border: 2px dashed var(--kx-line);
+  border-radius: 10px;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .kx-admin { right: 8px; bottom: 8px; width: 200px; }
+  .kx-bar input { width: 100%; }
+  .kx-bar label { flex-wrap: wrap; }
+}

@@ -1,0 +1,64 @@
+{
+  "header": {
+    "logoDesk": "assets/img/logo_full.svg",
+    "logoMob": "assets/img/logo_full_mob.svg",
+    "nav": {
+      "works": "Works",
+      "about": "About",
+      "contact": "Contact"
+    }
+  },
+  "home": {
+    "tagline": "Designer. Identity & Visual art.",
+    "videoDesk": "assets/video/video_desk.mp4",
+    "posterDesk": "assets/img/poster_desk.jpg",
+    "videoMob": "assets/video/video_mob.mp4",
+    "posterMob": "assets/img/poster_mob.jpg",
+    "blocks": []
+  },
+  "works": {
+    "allLabel": "All works",
+    "filters": [
+      {
+        "id": "identity",
+        "label": "Identity"
+      },
+      {
+        "id": "poster",
+        "label": "Poster"
+      },
+      {
+        "id": "editorial",
+        "label": "Editorial"
+      },
+      {
+        "id": "experiments",
+        "label": "Experiments"
+      }
+    ],
+    "blocks": []
+  },
+  "about": {
+    "storyImage": "assets/img/about_story.svg",
+    "storyAlt": "Once upon a time, I found my childhood diary with the words: “I want to be a designer.”",
+    "text": "A Valencia-based designer specializing \nin Identity & Visual art. Self-taught, started studying design in 2024 and further developed skills through courses at HSE Art and Design School and University of the Arts London.",
+    "blocks": []
+  },
+  "contact": {
+    "heading": "Get in touch via",
+    "email": "kkhlobustova@gmail.com",
+    "linkedinHeading": "Find me on",
+    "linkedinText": "LinkedIn",
+    "linkedinUrl": "",
+    "resumeHeading": "Download",
+    "resumeText": "Resume",
+    "resumeFile": "",
+    "blocks": [],
+    "iconEmail": "assets/img/icon_letter.svg",
+    "iconLinkedin": "assets/img/icon_heart.svg",
+    "iconResume": "assets/img/icon_download.svg"
+  },
+  "project": {
+    "nextHeadingImage": "assets/img/next_project.svg"
+  }
+}

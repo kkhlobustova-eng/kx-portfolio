@@ -1,0 +1,4 @@
+.DS_Store
+.idea/
+content/.backups/
+node_modules/
